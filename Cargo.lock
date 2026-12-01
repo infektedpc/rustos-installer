@@ -9,6 +9,9 @@ version = "0.1.0"
 [[package]]
 name = "rustos-image"
 version = "0.1.0"
+dependencies = [
+ "rustos-storage",
+]
 
 [[package]]
 name = "rustos-installer"
@@ -17,3 +20,7 @@ dependencies = [
  "rustos-fs",
  "rustos-image",
 ]
+
+[[package]]
+name = "rustos-storage"
+version = "0.1.0"
